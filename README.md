@@ -107,6 +107,7 @@ Recompiled games running on a Mac (Metal); the same games run on Android and in 
 | Chaos Breaker | ✅ | ✅ | — | [page](https://x2recomp.pablosouza.dev/Game-Chaos-Breaker) |
 | Persona 4 The Ultimate in Mayonaka Arena | ✅ | ✅ | — | [page](https://x2recomp.pablosouza.dev/Game-Persona-4-Arena) |
 | Contra - Evolution Revolution | — | — | ✅ | |
+| Dariusburst - Another Chronicle EX | — | — | ✅ | |
 | GigaWing Generations | — | — | ✅ | |
 | Homura | — | — | ✅ | |
 | Otomedius | — | — | ✅ | |
