@@ -111,6 +111,8 @@ Recompiled games running on a Mac (Metal); the same games run on Android and in 
 | Raiden III | — | — | ✅ | |
 | Raiden IV | — | — | ✅ | |
 | Shikigami no Shiro III | — | — | ✅ | |
+| Spica Adventure | — | — | scripted check | |
+| Trouble Witches | — | — | ✅ | |
 
 ✅ playable start to finish. Android is tested on a Samsung Galaxy Tab A11
 (Helio G99, Mali-G57), where these games run at 60 fps. The Windows column
