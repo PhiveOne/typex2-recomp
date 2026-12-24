@@ -109,14 +109,13 @@ Recompiled games running on a Mac (Metal); the same games run on Android and in 
 | GigaWing Generations | — | — | ✅ | |
 | Homura | — | — | ✅ | |
 | Raiden III | — | — | ✅ | |
-| Raiden IV | — | — | Linux check | |
-| Shikigami no Shiro III | — | — | Linux check | |
+| Raiden IV | — | — | ✅ | |
+| Shikigami no Shiro III | — | — | ✅ | |
 
 ✅ playable start to finish. Android is tested on a Samsung Galaxy Tab A11
 (Helio G99, Mali-G57), where these games run at 60 fps. The Windows column
 covers the Windows ports of the taitox2-recomp fork (SDL3, Vulkan-first
-rendering): ✅ played on Windows; *Linux check* means checked on Linux only,
-not yet played on Windows. The status of every
+rendering): ✅ played on Windows. The status of every
 Type X / X2 game, including the ones not supported yet:
 [Game status](https://x2recomp.pablosouza.dev/Game-Status); what doesn't work yet: [Known issues](https://x2recomp.pablosouza.dev/Known-Issues).
 
