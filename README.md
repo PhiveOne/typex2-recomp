@@ -111,7 +111,7 @@ Recompiled games running on a Mac (Metal); the same games run on Android and in 
 | Raiden III | — | — | ✅ | |
 | Raiden IV | — | — | ✅ | |
 | Shikigami no Shiro III | — | — | ✅ | |
-| Spica Adventure | — | — | scripted check | |
+| Spica Adventure | — | — | ✅ | |
 | Trouble Witches | — | — | ✅ | |
 
 ✅ playable start to finish. Android is tested on a Samsung Galaxy Tab A11
