@@ -108,6 +108,7 @@ Recompiled games running on a Mac (Metal); the same games run on Android and in 
 | Persona 4 The Ultimate in Mayonaka Arena | ✅ | ✅ | — | [page](https://x2recomp.pablosouza.dev/Game-Persona-4-Arena) |
 | GigaWing Generations | — | — | ✅ | |
 | Homura | — | — | ✅ | |
+| Otomedius | — | — | ✅ | |
 | Raiden III | — | — | ✅ | |
 | Raiden IV | — | — | ✅ | |
 | Shikigami no Shiro III | — | — | ✅ | |
