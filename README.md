@@ -92,6 +92,18 @@ Recompiled games running on a Mac (Metal); the same games run on Android and in 
 
 ## Games
 
+**Extras:** the Windows ports add features not normally available in the arcade
+games. Press Esc while playing: a game's own extras are under **GAME**, in the
+games that have them. For example:
+
+- [Super Street Fighter IV Arcade Edition](docs/Game-SSF4-AE.md#extras): Evil Ryu and Oni selectable, without the password
+- [Street Fighter IV](docs/Game-Street-Fighter-IV.md#extras): English or Japanese voices, and link play between two PCs
+- [Battle Gear 4 Tuned](docs/Game-Battle-Gear-4-Tuned.md#extras): all 24 courses, and special cars no menu of the game offers
+- [The King of Fighters XIII](docs/Game-KOF-XIII.md#extras): English voices, which its test menu does not show
+
+Every Windows port also has save states, rewind, fast forward, cheats, rapid
+fire and display shaders. Each game's page lists its own under **Extras**.
+
 | Game | Android | macOS | Windows | |
 |---|---|---|---|---|
 | The King of Fighters XII | ✅ | ✅ | — | [page](https://x2recomp.pablosouza.dev/Game-KOF-XII) |
@@ -133,8 +145,7 @@ Recompiled games running on a Mac (Metal); the same games run on Android and in 
 ✅ playable start to finish. Android is tested on a Samsung Galaxy Tab A11
 (Helio G99, Mali-G57), where these games run at 60 fps. The Windows column
 covers the Windows ports of the taitox2-recomp fork (SDL3, Vulkan-first
-rendering): ✅ played on Windows. Press Esc in a Windows port for its menu: a game's
-own extra features are under **GAME**, and its page lists them under Extras. The status of every
+rendering): ✅ played on Windows. The status of every
 Type X / X2 game, including the ones not supported yet:
 [Game status](https://x2recomp.pablosouza.dev/Game-Status); what doesn't work yet: [Known issues](https://x2recomp.pablosouza.dev/Known-Issues).
 
