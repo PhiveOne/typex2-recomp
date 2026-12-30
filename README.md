@@ -54,7 +54,9 @@ TeknoParrot-format dumps work here.
 
 **Bring your own games.** Nothing from the games is in this project or its
 releases: you point the launcher at your own copy, and the recompiling
-happens on your computer.
+happens on your computer. The executables each game was tested with are listed by SHA-256 in
+[tested executables](https://x2recomp.pablosouza.dev/Game-Status#tested-executables): if a game
+crashes, check that yours matches.
 
 ## Screenshots
 
@@ -90,43 +92,25 @@ Recompiled games running on a Mac (Metal); the same games run on Android and in 
 
 ## Games
 
-| Game | Android | macOS | Windows | |
-|---|---|---|---|---|
-| The King of Fighters XII | ✅ | ✅ | — | [page](https://x2recomp.pablosouza.dev/Game-KOF-XII) |
-| The King of Fighters XIII | ✅ | ✅ | — | [page](https://x2recomp.pablosouza.dev/Game-KOF-XIII) |
-| The King of Fighters XIII Climax | ✅ | ✅ | — | [page](https://x2recomp.pablosouza.dev/Game-KOF-XIII-Climax) |
-| Super Street Fighter IV Arcade Edition | ✅ | ✅ | ✅ | [page](https://x2recomp.pablosouza.dev/Game-SSF4-AE) |
-| BlazBlue: Continuum Shift | ✅ | ✅ | — | [page](https://x2recomp.pablosouza.dev/Game-BlazBlue-CS) |
-| BlazBlue: Calamity Trigger | ✅ | ✅ | — | [page](https://x2recomp.pablosouza.dev/Game-BlazBlue-CT) |
-| The King of Fighters '98 Ultimate Match | ✅ | ✅ | ✅ | [page](https://x2recomp.pablosouza.dev/Game-KOF-98-UM) |
-| The King of Fighters Maximum Impact Regulation A | ✅ | ✅ | — | [page](https://x2recomp.pablosouza.dev/Game-KOF-MI-Regulation-A) |
-| Samurai Shodown: Edge of Destiny | fights run, 60 fps (SD mode) | arcade runs (scripted) | ✅ | [page](https://x2recomp.pablosouza.dev/Game-Samurai-Shodown-EoD) |
-| Gouketsuji Ichizoku Matsuri Senzo Kuyou | ✅ | ✅ | — | [page](https://x2recomp.pablosouza.dev/Game-Gouketsuji-Matsuri) |
-| The King of Fighters 2002 Unlimited Match | ✅ | ✅ | — | [page](https://x2recomp.pablosouza.dev/Game-KOF-2002-UM) |
-| The King of Fighters '98 Ultimate Match Final Edition | ✅ | ✅ | — | [page](https://x2recomp.pablosouza.dev/Game-KOF-98-UM-FE) |
-| Chaos Breaker | ✅ | ✅ | — | [page](https://x2recomp.pablosouza.dev/Game-Chaos-Breaker) |
-| Persona 4 The Ultimate in Mayonaka Arena | ✅ | ✅ | — | [page](https://x2recomp.pablosouza.dev/Game-Persona-4-Arena) |
-| Battle Gear 4 Tuned | — | — | ✅ | |
-| Contra - Evolution Revolution | — | — | ✅ | |
-| Crimzon Clover | — | — | ✅ | |
-| Dariusburst - Another Chronicle EX | — | — | ✅ | |
-| Deathsmiles II | — | — | ✅ | |
-| GigaWing Generations | — | — | ✅ | |
-| Homura | — | — | ✅ | |
-| KOF Sky Stage | — | — | ✅ | |
-| Otomedius | — | — | ✅ | |
-| Raiden III | — | — | ✅ | |
-| Raiden IV | — | — | ✅ | |
-| Shikigami no Shiro III | — | — | ✅ | |
-| Spica Adventure | — | — | ✅ | |
-| Street Fighter IV | — | — | ✅ | |
-| Tetris The Grand Master 3 Terror Instinct | — | — | ✅ | |
-| Trouble Witches | — | — | ✅ | |
+| Game | Android | macOS | |
+|---|---|---|---|
+| The King of Fighters XII | ✅ | ✅ | [page](https://x2recomp.pablosouza.dev/Game-KOF-XII) |
+| The King of Fighters XIII | ✅ | ✅ | [page](https://x2recomp.pablosouza.dev/Game-KOF-XIII) |
+| The King of Fighters XIII Climax | ✅ | ✅ | [page](https://x2recomp.pablosouza.dev/Game-KOF-XIII-Climax) |
+| Super Street Fighter IV Arcade Edition | ✅ | ✅ | [page](https://x2recomp.pablosouza.dev/Game-SSF4-AE) |
+| BlazBlue: Continuum Shift | ✅ | ✅ | [page](https://x2recomp.pablosouza.dev/Game-BlazBlue-CS) |
+| BlazBlue: Calamity Trigger | ✅ | ✅ | [page](https://x2recomp.pablosouza.dev/Game-BlazBlue-CT) |
+| The King of Fighters '98 Ultimate Match | ✅ | ✅ | [page](https://x2recomp.pablosouza.dev/Game-KOF-98-UM) |
+| The King of Fighters Maximum Impact Regulation A | ✅ | ✅ | [page](https://x2recomp.pablosouza.dev/Game-KOF-MI-Regulation-A) |
+| Samurai Shodown: Edge of Destiny | fights run, 60 fps (SD mode) | arcade runs (scripted) | [page](https://x2recomp.pablosouza.dev/Game-Samurai-Shodown-EoD) |
+| Gouketsuji Ichizoku Matsuri Senzo Kuyou | ✅ | ✅ | [page](https://x2recomp.pablosouza.dev/Game-Gouketsuji-Matsuri) |
+| The King of Fighters 2002 Unlimited Match | ✅ | ✅ | [page](https://x2recomp.pablosouza.dev/Game-KOF-2002-UM) |
+| The King of Fighters '98 Ultimate Match Final Edition | ✅ | ✅ | [page](https://x2recomp.pablosouza.dev/Game-KOF-98-UM-FE) |
+| Chaos Breaker | ✅ | ✅ | [page](https://x2recomp.pablosouza.dev/Game-Chaos-Breaker) |
+| Persona 4 The Ultimate in Mayonaka Arena | ✅ | ✅ | [page](https://x2recomp.pablosouza.dev/Game-Persona-4-Arena) |
 
 ✅ playable start to finish. Android is tested on a Samsung Galaxy Tab A11
-(Helio G99, Mali-G57), where these games run at 60 fps. The Windows column
-covers the Windows ports of the taitox2-recomp fork (SDL3, Vulkan-first
-rendering): ✅ played on Windows. The status of every
+(Helio G99, Mali-G57), where these games run at 60 fps. The status of every
 Type X / X2 game, including the ones not supported yet:
 [Game status](https://x2recomp.pablosouza.dev/Game-Status); what doesn't work yet: [Known issues](https://x2recomp.pablosouza.dev/Known-Issues).
 
