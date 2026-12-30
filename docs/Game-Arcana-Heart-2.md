@@ -44,19 +44,21 @@ with an I/O board of its own.
 
 Features not normally available in the arcade game, added by the Windows port.
 
-Press Esc and open **Game**.
+These are in the port's menu, under **GAME**: press Esc to open it.
 
 | Extra | What it does |
 |---|---|
 | **Fast start** | The sounds load in about 5 seconds instead of the board's 40. On by default |
 
-**In every Windows port** (Esc menu):
-- Save states: nine slots, with a picture of each (F7). They load until the
-  game is closed, on the screen they were saved on.
-- Rewind (F8; off by default) and fast forward (hold Tab).
-- Cheats from `.cht` files, and rapid fire for any button.
-- Rebindable keys and controllers.
-- Display shaders: sharp, CRT, smooth, LCD and monochrome (Vulkan only).
+**In every Windows port**, on the other pages of the Esc menu:
+- **SYSTEM:** save states, nine slots with a picture of each (F7). They load
+  until the game is closed, on the screen they were saved on. Also rewind (F8;
+  off by default).
+- **CHEATS:** cheats from `.cht` files.
+- **CONTROLS:** rebindable keys and controllers, and rapid fire.
+- **GRAPHICS:** display shaders: sharp, CRT, smooth, LCD and monochrome (Vulkan
+  only).
+- Fast forward: hold Tab.
 
 ## Known issues
 

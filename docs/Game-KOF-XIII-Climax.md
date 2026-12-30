@@ -38,7 +38,7 @@ Same panel as [KOF XII](Game-KOF-XII.md).
 
 Features not normally available in the arcade game, added by the Windows port.
 
-Press Esc and open **Game**. A change is used from **Reset game** or the next start.
+These are in the port's menu, under **GAME**: press Esc to open it. A change is used from **Reset game** or the next start.
 Each row's first choice leaves the game as it was.
 
 | Extra | What it does |
@@ -56,13 +56,15 @@ Each row's first choice leaves the game as it was.
 | **Attract sound** | Sound while nobody plays |
 | **Coin slots** | Individual, or Common: a coin counts for both players |
 
-**In every Windows port** (Esc menu):
-- Save states: nine slots, with a picture of each (F7). They load until the
-  game is closed, on the screen they were saved on.
-- Rewind (F8; off by default) and fast forward (hold Tab).
-- Cheats from `.cht` files, and rapid fire for any button.
-- Rebindable keys and controllers.
-- Display shaders: sharp, CRT, smooth, LCD and monochrome (Vulkan only).
+**In every Windows port**, on the other pages of the Esc menu:
+- **SYSTEM:** save states, nine slots with a picture of each (F7). They load
+  until the game is closed, on the screen they were saved on. Also rewind (F8;
+  off by default).
+- **CHEATS:** cheats from `.cht` files.
+- **CONTROLS:** rebindable keys and controllers, and rapid fire.
+- **GRAPHICS:** display shaders: sharp, CRT, smooth, LCD and monochrome (Vulkan
+  only).
+- Fast forward: hold Tab.
 
 ## Known issues
 

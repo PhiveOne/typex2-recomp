@@ -96,7 +96,7 @@ Recompiled games running on a Mac (Metal); the same games run on Android and in 
 |---|---|---|---|---|
 | The King of Fighters XII | ✅ | ✅ | — | [page](https://x2recomp.pablosouza.dev/Game-KOF-XII) |
 | The King of Fighters XIII | ✅ | ✅ | ✅ | [page](docs/Game-KOF-XIII.md) |
-| The King of Fighters XIII Climax | ✅ | ✅ | — | [page](docs/Game-KOF-XIII-Climax.md) |
+| The King of Fighters XIII Climax | ✅ | ✅ | ✅ | [page](docs/Game-KOF-XIII-Climax.md) |
 | Super Street Fighter IV Arcade Edition | ✅ | ✅ | ✅ | [page](docs/Game-SSF4-AE.md) |
 | BlazBlue: Continuum Shift | ✅ | ✅ | ✅ | [page](docs/Game-BlazBlue-CS.md) |
 | BlazBlue: Calamity Trigger | ✅ | ✅ | ✅ | [page](docs/Game-BlazBlue-CT.md) |
@@ -107,7 +107,7 @@ Recompiled games running on a Mac (Metal); the same games run on Android and in 
 | The King of Fighters 2002 Unlimited Match | ✅ | ✅ | — | [page](https://x2recomp.pablosouza.dev/Game-KOF-2002-UM) |
 | The King of Fighters '98 Ultimate Match Final Edition | ✅ | ✅ | — | [page](https://x2recomp.pablosouza.dev/Game-KOF-98-UM-FE) |
 | Chaos Breaker | ✅ | ✅ | ✅ | [page](docs/Game-Chaos-Breaker.md) |
-| Persona 4 The Ultimate in Mayonaka Arena | ✅ | ✅ | — | [page](docs/Game-Persona-4-Arena.md) |
+| Persona 4 The Ultimate in Mayonaka Arena | ✅ | ✅ | ✅ | [page](docs/Game-Persona-4-Arena.md) |
 | Arcana Heart 2 | — | — | ✅ | [page](docs/Game-Arcana-Heart-2.md) |
 | Arcana Heart 2, Suggoi! | — | — | ✅ | [page](docs/Game-Arcana-Heart-2-Suggoi.md) |
 | Arcana Heart 3 | — | — | ✅ | [page](docs/Game-Arcana-Heart-3.md) |
@@ -133,7 +133,8 @@ Recompiled games running on a Mac (Metal); the same games run on Android and in 
 ✅ playable start to finish. Android is tested on a Samsung Galaxy Tab A11
 (Helio G99, Mali-G57), where these games run at 60 fps. The Windows column
 covers the Windows ports of the taitox2-recomp fork (SDL3, Vulkan-first
-rendering): ✅ played on Windows. The status of every
+rendering): ✅ played on Windows. Press Esc in a Windows port for its menu: a game's
+own extra features are under **GAME**, and its page lists them under Extras. The status of every
 Type X / X2 game, including the ones not supported yet:
 [Game status](https://x2recomp.pablosouza.dev/Game-Status); what doesn't work yet: [Known issues](https://x2recomp.pablosouza.dev/Known-Issues).
 
