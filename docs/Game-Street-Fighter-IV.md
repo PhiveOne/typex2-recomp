@@ -42,10 +42,29 @@ Each row's first choice leaves the game as it was.
 
 | Extra | What it does |
 |---|---|
+| **Secret characters** | Gouki (Akuma) and Gouken without the password the test menu asks for. Gouki: to play, and he may appear as a CPU opponent. Gouki, CPU Gouken: Gouken may appear as a CPU opponent too. Gouki, Gouken: both to play. Locked hides them |
 | **Voices** | Japanese or English, apart from the text: also the announcer. The game's own are Japanese, also with English text |
 | **Language** | Japanese or English |
 | **Free play** | Start without coins |
+| **Difficulty** | 1 to 8 |
+| **Damage** | Light, Normal, Heavy, Heaviest |
+| **Game speed** | Slowest, Slow, Normal |
+| **Clock speed** | Slow, Normal, Fast, Fastest: the round's clock |
+| **CPU rounds** | 1, 3, 5, 7: the most rounds in a fight against the CPU |
+| **Versus rounds** | 1, 3, 5, 7: the most rounds in a fight between two players |
+| **Win limit** | Off, 1, 3, 5, 10, 20, 30: fights won in a row against other players before the game ends for both |
+| **Continue** | Off, On |
+| **Announcer** | Off, On |
+| **Attract sound** | Off, Half, On: sound while nobody plays |
 | **Link play** | Two PCs with the same game on the same network play against each other, as linked cabinets did. Choose Master on one and Slave on the other, then Reset game on both. Save states, rewind, fast forward and cheats are off while it is on |
+
+Neither secret character has a face on the character select:
+- **Gouki:** go up from the top row, or down from the bottom row.
+- **Gouken:** go left or right past the edge of the upper two rows.
+
+The game made Gouken as an opponent only, and no password lets you play him. He
+has one colour, whichever button picks him, and he can't be chosen while Link
+play is on. Arcade mode to its end with him is not tested.
 
 **In every Windows port**, on the other pages of the Esc menu:
 - **SYSTEM:** save states, nine slots with a picture of each (F7). They load
