@@ -92,18 +92,6 @@ Recompiled games running on a Mac (Metal); the same games run on Android and in 
 
 ## Games
 
-**Extras:** the Windows ports add features not normally available in the arcade
-games. Press Esc while playing: a game's own extras are under **GAME**, in the
-games that have them. For example:
-
-- [Super Street Fighter IV Arcade Edition](docs/Game-SSF4-AE.md#extras): Evil Ryu and Oni selectable, without the password
-- [Street Fighter IV](docs/Game-Street-Fighter-IV.md#extras): English or Japanese voices, and link play between two PCs
-- [Battle Gear 4 Tuned](docs/Game-Battle-Gear-4-Tuned.md#extras): all 24 courses, and special cars no menu of the game offers
-- [The King of Fighters XIII](docs/Game-KOF-XIII.md#extras): English voices, which its test menu does not show
-
-Every Windows port also has save states, rewind, fast forward, cheats, rapid
-fire and display shaders. Each game's page lists its own under **Extras**.
-
 | Game | Android | macOS | Windows | |
 |---|---|---|---|---|
 | The King of Fighters XII | ✅ | ✅ | — | [page](https://x2recomp.pablosouza.dev/Game-KOF-XII) |
