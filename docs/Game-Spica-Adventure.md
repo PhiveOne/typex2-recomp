@@ -25,6 +25,18 @@ Two buttons, for one player: S and D on the keyboard, A and B on the controller.
 - **Rendered at 640×480**, not twice that: the linear filter read past the edges
   of the tiles and left dark lines in the sky and along the sprites.
 
+## Extras
+
+Features not normally available in the arcade game, added by the Windows port.
+
+**In every Windows port** (Esc menu):
+- Save states: nine slots, with a picture of each (F7). They load until the
+  game is closed, on the screen they were saved on.
+- Rewind (F8; off by default) and fast forward (hold Tab).
+- Cheats from `.cht` files, and rapid fire for any button.
+- Rebindable keys and controllers.
+- Display shaders: sharp, CRT, smooth, LCD and monochrome (Vulkan only).
+
 ## Known issues
 
 - Loud moments pass full scale in the sound mix and are clipped.

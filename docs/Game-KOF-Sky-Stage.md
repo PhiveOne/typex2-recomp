@@ -29,6 +29,18 @@ Very little: it is [Raiden IV](Game-Raiden-IV.md)'s engine, and it ran at once.
 - Its three buttons have names of their own, not the KOF fighting games' four.
 - Screenshots of vertical games are upright on Vulkan too.
 
+## Extras
+
+Features not normally available in the arcade game, added by the Windows port.
+
+**In every Windows port** (Esc menu):
+- Save states: nine slots, with a picture of each (F7). They load until the
+  game is closed, on the screen they were saved on.
+- Rewind (F8; off by default) and fast forward (hold Tab).
+- Cheats from `.cht` files, and rapid fire for any button.
+- Rebindable keys and controllers.
+- Display shaders: sharp, CRT, smooth, LCD and monochrome (Vulkan only).
+
 ## Known issues
 
 - Saving a state pauses the game for about 0.1 s.

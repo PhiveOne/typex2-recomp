@@ -58,6 +58,29 @@ X2_PAD=l1=123,west=1,north=2,r1=3,l2=456,south=4,east=5,r2=6
   - fp16 pixel shaders.
   - RGB565 for opaque DXT1 textures.
 
+## Extras
+
+Features not normally available in the arcade game, added by the Windows port.
+
+Press Esc and open **Game**. A change is used from **Reset game** or the next start.
+Each row's first choice leaves the game as it was.
+
+| Extra | What it does |
+|---|---|
+| **Secret characters** | Evil Ryu, or Evil Ryu and Oni, on the character select screen, without the password the test menu asks for. Locked hides them |
+| **Voices** | Japanese or English, apart from the text: also the announcer, the rivals' lines and the endings |
+| **Language** | Japanese or English |
+| **Free play** | Start without coins |
+| **Link play** | Two PCs with the same game on the same network play against each other, as linked cabinets did. Choose Master on one and Slave on the other, then Reset game on both. Save states, rewind, fast forward and cheats are off while it is on |
+
+**In every Windows port** (Esc menu):
+- Save states: nine slots, with a picture of each (F7). They load until the
+  game is closed, on the screen they were saved on.
+- Rewind (F8; off by default) and fast forward (hold Tab).
+- Cheats from `.cht` files, and rapid fire for any button.
+- Rebindable keys and controllers.
+- Display shaders: sharp, CRT, smooth, LCD and monochrome (Vulkan only).
+
 ## Known issues
 
 - With OpenGL (`X2_RENDERER=gl`) a few stages are GPU-bound at 50-55 fps on the Galaxy Tab A11 (Mali-G57 MC2).

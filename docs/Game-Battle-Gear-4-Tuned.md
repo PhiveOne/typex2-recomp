@@ -27,12 +27,6 @@ With manual shift, shifting up and down goes through the six gears and works
 the clutch for you. In the test menu shift up and down move the cursor and
 Start decides.
 
-**Two PCs** on the same network can race each other: Esc menu, Game > Link play,
-Master on one and Slave on the other, then Reset game on both.
-
-**Game page** (Esc menu, Game): Courses (the 12 the game opens by itself, or
-all 24), Free play, and Special cars (tuned versions of seven cars).
-
 ## What it needed
 
 The first driving game here.
@@ -48,6 +42,32 @@ The first driving game here.
   format, which the mixer now follows.
 - **OpenGL stencil.** The reference value is clamped there where Direct3D keeps
   its low 8 bits, and the course map was never drawn.
+
+## Extras
+
+Features not normally available in the arcade game, added by the Windows port.
+
+Press Esc and open **Game**. A change is used from **Reset game** or the next start.
+
+| Extra | What it does |
+|---|---|
+| **Courses** | Standard: the 12 courses the game opens by itself. All: all 24. The other 12 were opened by Taito's server, now gone |
+| **Special cars** | Tuned versions of seven cars, which no menu of the game offers: RX-7 (FD3S), Lancer Evolution IX GSR, Fairlady Z, Skyline GT-R (R33 and R34), Impreza spec C (GDB) and Altezza. On 2 gives the Fairlady Z its second version |
+| **Free play** | Start without coins |
+| **Link play** | Two PCs with the same game on the same network play against each other, as linked cabinets did. Choose Master on one and Slave on the other, then Reset game on both. Save states, rewind, fast forward and cheats are off while it is on |
+
+Choose a special car like any other: the menus show the standard car, the race
+has the tuned one. Linked races always use the standard cars. For a linked race,
+start on both PCs at about the same time, and choose Race Mode and the same
+course on both.
+
+**In every Windows port** (Esc menu):
+- Save states: nine slots, with a picture of each (F7). They load until the
+  game is closed, on the screen they were saved on.
+- Rewind (F8; off by default) and fast forward (hold Tab).
+- Cheats from `.cht` files, and rapid fire for any button.
+- Rebindable keys and controllers.
+- Display shaders: sharp, CRT, smooth, LCD and monochrome (Vulkan only).
 
 ## Known issues
 

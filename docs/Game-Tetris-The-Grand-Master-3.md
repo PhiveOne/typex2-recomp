@@ -31,6 +31,18 @@ Left and right choose letters in the name entry.
 - **Picture shape:** 448 of a 4:3 monitor's 480 lines, so it is not stretched
   to 4:3.
 
+## Extras
+
+Features not normally available in the arcade game, added by the Windows port.
+
+**In every Windows port** (Esc menu):
+- Save states: nine slots, with a picture of each (F7). They load until the
+  game is closed, on the screen they were saved on.
+- Rewind (F8; off by default) and fast forward (hold Tab).
+- Cheats from `.cht` files, and rapid fire for any button.
+- Rebindable keys and controllers.
+- Display shaders: sharp, CRT, smooth, LCD and monochrome (Vulkan only).
+
 ## Known issues
 
 - The name "AAA" is not accepted for a new player; taken for the game's own

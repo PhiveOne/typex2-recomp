@@ -20,12 +20,7 @@ Six buttons, three punches over three kicks, light to hard.
 | Keyboard | S D F | E R T | W | Q |
 | Controller | X Y RB | A B RT | LB | LT |
 
-Each cabinet had one panel, so player 2's controls do nothing. **Two PCs** on
-the same network can play each other: Esc menu, Game > Link play, Master on one
-and Slave on the other, then Reset game on both.
-
-**Game page** (Esc menu, Game): Language (Japanese or English), Voices, apart
-from the text, and Free play.
+Each cabinet had one panel, so player 2's controls do nothing.
 
 ## What it needed
 
@@ -37,6 +32,28 @@ from the text, and Free play.
   keeps its contents. It got the sky and the lights, and washed the fights out.
 - No patches: its main loop has no frame limiter of its own, unlike
   [its sequel's](Game-SSF4-AE.md).
+
+## Extras
+
+Features not normally available in the arcade game, added by the Windows port.
+
+Press Esc and open **Game**. A change is used from **Reset game** or the next start.
+Each row's first choice leaves the game as it was.
+
+| Extra | What it does |
+|---|---|
+| **Voices** | Japanese or English, apart from the text: also the announcer. The game's own are Japanese, also with English text |
+| **Language** | Japanese or English |
+| **Free play** | Start without coins |
+| **Link play** | Two PCs with the same game on the same network play against each other, as linked cabinets did. Choose Master on one and Slave on the other, then Reset game on both. Save states, rewind, fast forward and cheats are off while it is on |
+
+**In every Windows port** (Esc menu):
+- Save states: nine slots, with a picture of each (F7). They load until the
+  game is closed, on the screen they were saved on.
+- Rewind (F8; off by default) and fast forward (hold Tab).
+- Cheats from `.cht` files, and rapid fire for any button.
+- Rebindable keys and controllers.
+- Display shaders: sharp, CRT, smooth, LCD and monochrome (Vulkan only).
 
 ## Known issues
 

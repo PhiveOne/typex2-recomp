@@ -56,6 +56,24 @@ X2_PAD=l1=1,west=2,north=3,r1=123,l2=4,south=23,east=12,r2=1234
   - `UpdateTexture` uploads straight from the source.
   - The worst transition pause went from about 430 ms to about 230 ms.
 
+## Extras
+
+Features not normally available in the arcade game, added by the Windows port.
+
+Press Esc and open **Game**. A change is used from **Reset game** or the next start.
+
+| Extra | What it does |
+|---|---|
+| **Language** | Japanese, English, Chinese or Korean, without opening the test menu |
+
+**In every Windows port** (Esc menu):
+- Save states: nine slots, with a picture of each (F7). They load until the
+  game is closed, on the screen they were saved on.
+- Rewind (F8; off by default) and fast forward (hold Tab).
+- Cheats from `.cht` files, and rapid fire for any button.
+- Rebindable keys and controllers.
+- Display shaders: sharp, CRT, smooth, LCD and monochrome (Vulkan only).
+
 ## Known issues
 
 - D3DX effect `Get*Array`, parameter blocks and `CloneEffect` are missing.

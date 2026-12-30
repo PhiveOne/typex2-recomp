@@ -95,19 +95,19 @@ Recompiled games running on a Mac (Metal); the same games run on Android and in 
 | Game | Android | macOS | Windows | |
 |---|---|---|---|---|
 | The King of Fighters XII | ✅ | ✅ | — | [page](https://x2recomp.pablosouza.dev/Game-KOF-XII) |
-| The King of Fighters XIII | ✅ | ✅ | ✅ | [page](https://x2recomp.pablosouza.dev/Game-KOF-XIII) |
-| The King of Fighters XIII Climax | ✅ | ✅ | — | [page](https://x2recomp.pablosouza.dev/Game-KOF-XIII-Climax) |
-| Super Street Fighter IV Arcade Edition | ✅ | ✅ | ✅ | [page](https://x2recomp.pablosouza.dev/Game-SSF4-AE) |
-| BlazBlue: Continuum Shift | ✅ | ✅ | ✅ | [page](https://x2recomp.pablosouza.dev/Game-BlazBlue-CS) |
-| BlazBlue: Calamity Trigger | ✅ | ✅ | ✅ | [page](https://x2recomp.pablosouza.dev/Game-BlazBlue-CT) |
-| The King of Fighters '98 Ultimate Match | ✅ | ✅ | ✅ | [page](https://x2recomp.pablosouza.dev/Game-KOF-98-UM) |
-| The King of Fighters Maximum Impact Regulation A | ✅ | ✅ | ✅ | [page](https://x2recomp.pablosouza.dev/Game-KOF-MI-Regulation-A) |
-| Samurai Shodown: Edge of Destiny | fights run, 60 fps (SD mode) | arcade runs (scripted) | ✅ | [page](https://x2recomp.pablosouza.dev/Game-Samurai-Shodown-EoD) |
-| Gouketsuji Ichizoku Matsuri Senzo Kuyou | ✅ | ✅ | ✅ | [page](https://x2recomp.pablosouza.dev/Game-Gouketsuji-Matsuri) |
+| The King of Fighters XIII | ✅ | ✅ | ✅ | [page](docs/Game-KOF-XIII.md) |
+| The King of Fighters XIII Climax | ✅ | ✅ | — | [page](docs/Game-KOF-XIII-Climax.md) |
+| Super Street Fighter IV Arcade Edition | ✅ | ✅ | ✅ | [page](docs/Game-SSF4-AE.md) |
+| BlazBlue: Continuum Shift | ✅ | ✅ | ✅ | [page](docs/Game-BlazBlue-CS.md) |
+| BlazBlue: Calamity Trigger | ✅ | ✅ | ✅ | [page](docs/Game-BlazBlue-CT.md) |
+| The King of Fighters '98 Ultimate Match | ✅ | ✅ | ✅ | [page](docs/Game-KOF-98-UM.md) |
+| The King of Fighters Maximum Impact Regulation A | ✅ | ✅ | ✅ | [page](docs/Game-KOF-MI-Regulation-A.md) |
+| Samurai Shodown: Edge of Destiny | fights run, 60 fps (SD mode) | arcade runs (scripted) | ✅ | [page](docs/Game-Samurai-Shodown-EoD.md) |
+| Gouketsuji Ichizoku Matsuri Senzo Kuyou | ✅ | ✅ | ✅ | [page](docs/Game-Gouketsuji-Matsuri.md) |
 | The King of Fighters 2002 Unlimited Match | ✅ | ✅ | — | [page](https://x2recomp.pablosouza.dev/Game-KOF-2002-UM) |
 | The King of Fighters '98 Ultimate Match Final Edition | ✅ | ✅ | — | [page](https://x2recomp.pablosouza.dev/Game-KOF-98-UM-FE) |
-| Chaos Breaker | ✅ | ✅ | ✅ | [page](https://x2recomp.pablosouza.dev/Game-Chaos-Breaker) |
-| Persona 4 The Ultimate in Mayonaka Arena | ✅ | ✅ | — | [page](https://x2recomp.pablosouza.dev/Game-Persona-4-Arena) |
+| Chaos Breaker | ✅ | ✅ | ✅ | [page](docs/Game-Chaos-Breaker.md) |
+| Persona 4 The Ultimate in Mayonaka Arena | ✅ | ✅ | — | [page](docs/Game-Persona-4-Arena.md) |
 | Arcana Heart 2 | — | — | ✅ | [page](docs/Game-Arcana-Heart-2.md) |
 | Arcana Heart 2, Suggoi! | — | — | ✅ | [page](docs/Game-Arcana-Heart-2-Suggoi.md) |
 | Arcana Heart 3 | — | — | ✅ | [page](docs/Game-Arcana-Heart-3.md) |

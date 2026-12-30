@@ -45,6 +45,36 @@ Select). [Controls](Controls.md).
   supported the load failed and the game crashed when it used the texture, at the
   start of the stage ([#12](https://github.com/PabloVSouza/typex2-recomp/issues/12)).
 
+## Extras
+
+Features not normally available in the arcade game, added by the Windows port.
+
+Press Esc and open **Game**. A change is used from **Reset game** or the next start.
+Each row's first choice leaves the game as it was.
+
+| Extra | What it does |
+|---|---|
+| **Language** | English for the commentary, the fighters' titles and the story texts, which the test menu does not offer. Menus and pictures stay Japanese |
+| **Difficulty** | Beginner, Easy, Normal, Hard, Very hard, Hell |
+| **CPU rounds** | 1 to 5: rounds to win against the CPU |
+| **Versus rounds** | 1 to 5: rounds to win between two players |
+| **Round time** | 30, 45, 60, 75, 99 |
+| **Score attack** | Whether the mode is offered |
+| **Coin mode** | Common (a coin counts for both players), Individual, Free play, Event mode (not tried) |
+| **Play fee** | The coins a game costs, 1 to 4 |
+| **Continue fee** | The coins a continue costs, 1 to 4, when a play fee is set |
+| **Continue** | Off, On |
+| **Attract sound** | Sound while nobody plays |
+| **Volumes** | Effects, voices, music and the navigator, each 0 % to 100 % |
+
+**In every Windows port** (Esc menu):
+- Save states: nine slots, with a picture of each (F7). They load until the
+  game is closed, on the screen they were saved on.
+- Rewind (F8; off by default) and fast forward (hold Tab).
+- Cheats from `.cht` files, and rapid fire for any button.
+- Rebindable keys and controllers.
+- Display shaders: sharp, CRT, smooth, LCD and monochrome (Vulkan only).
+
 ## Known issues
 
 - Its own fonts (FOT-NewRodinPro, FOT-Skip) are not in the dump: menu text uses

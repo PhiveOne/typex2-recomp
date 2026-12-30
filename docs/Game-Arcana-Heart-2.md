@@ -40,6 +40,24 @@ with an I/O board of its own.
   on the board and about 5 here. Esc menu, GAME > Fast start turns that off for
   the board's own pace.
 
+## Extras
+
+Features not normally available in the arcade game, added by the Windows port.
+
+Press Esc and open **Game**.
+
+| Extra | What it does |
+|---|---|
+| **Fast start** | The sounds load in about 5 seconds instead of the board's 40. On by default |
+
+**In every Windows port** (Esc menu):
+- Save states: nine slots, with a picture of each (F7). They load until the
+  game is closed, on the screen they were saved on.
+- Rewind (F8; off by default) and fast forward (hold Tab).
+- Cheats from `.cht` files, and rapid fire for any button.
+- Rebindable keys and controllers.
+- Display shaders: sharp, CRT, smooth, LCD and monochrome (Vulkan only).
+
 ## Known issues
 
 - The opening movie's picture ends about 0.7 s ahead of its music: the game

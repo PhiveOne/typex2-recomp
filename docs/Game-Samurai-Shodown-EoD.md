@@ -105,6 +105,18 @@ the SD versions).
 The game opens `Dic32.dll`, a smart-card reader client, only from code that
 this `game.exe` does not run.
 
+## Extras
+
+Features not normally available in the arcade game, added by the Windows port.
+
+**In every Windows port** (Esc menu):
+- Save states: nine slots, with a picture of each (F7). They load until the
+  game is closed, on the screen they were saved on.
+- Rewind (F8; off by default) and fast forward (hold Tab).
+- Cheats from `.cht` files, and rapid fire for any button.
+- Rebindable keys and controllers.
+- Display shaders: sharp, CRT, smooth, LCD and monochrome (Vulkan only).
+
 ## Known issues
 
 - **Movies blinked** on Android: single black frames, a few a minute in

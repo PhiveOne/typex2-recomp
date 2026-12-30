@@ -28,6 +28,18 @@ Same buttons and default layout as [Arcana Heart 2](Game-Arcana-Heart-2.md).
   192 background tiles for every stage; the open parts of a tile that was
   opaque in the first stage were black. Such a texture now moves to RGBA8.
 
+## Extras
+
+Features not normally available in the arcade game, added by the Windows port.
+
+**In every Windows port** (Esc menu):
+- Save states: nine slots, with a picture of each (F7). They load until the
+  game is closed, on the screen they were saved on.
+- Rewind (F8; off by default) and fast forward (hold Tab).
+- Cheats from `.cht` files, and rapid fire for any button.
+- Rebindable keys and controllers.
+- Display shaders: sharp, CRT, smooth, LCD and monochrome (Vulkan only).
+
 ## Known issues
 
 - Pauses of up to 0.3 s at screen changes, where the game waits for its own

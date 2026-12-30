@@ -35,3 +35,21 @@ Very little: the first game from Taito's own engine, and the oldest one here.
   (32 MB), so the instruments sound close to the cabinet's but not the same.
   The game rebuilds DirectMusic for every track change, sets a master volume
   and fades it. Until this was added the game had no music at all.
+
+## Extras
+
+Features not normally available in the arcade game, added by the Windows port.
+
+Press Esc and open **Game**. A change is used from **Reset game** or the next start.
+
+| Extra | What it does |
+|---|---|
+| **Language** | Japanese or English, with the overseas versions of some fighters |
+
+**In every Windows port** (Esc menu):
+- Save states: nine slots, with a picture of each (F7). They load until the
+  game is closed, on the screen they were saved on.
+- Rewind (F8; off by default) and fast forward (hold Tab).
+- Cheats from `.cht` files, and rapid fire for any button.
+- Rebindable keys and controllers.
+- Display shaders: sharp, CRT, smooth, LCD and monochrome (Vulkan only).

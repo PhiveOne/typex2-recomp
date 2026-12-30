@@ -29,6 +29,18 @@ A credit is two coins. Players 3 and 4 play on the third and fourth controller.
   shader translation.
 - **The volume knob** reads fully up; at 0 the game is silent.
 
+## Extras
+
+Features not normally available in the arcade game, added by the Windows port.
+
+**In every Windows port** (Esc menu):
+- Save states: nine slots, with a picture of each (F7). They load until the
+  game is closed, on the screen they were saved on.
+- Rewind (F8; off by default) and fast forward (hold Tab).
+- Cheats from `.cht` files, and rapid fire for any button.
+- Rebindable keys and controllers.
+- Display shaders: sharp, CRT, smooth, LCD and monochrome (Vulkan only).
+
 ## Known issues
 
 - The English is partial: mode descriptions, how-to-play and the test menu are

@@ -34,6 +34,36 @@ Same panel as [KOF XII](Game-KOF-XII.md).
 - **Archive tool.** `tools/kofarc` lists and extracts `media.kof`, decrypting
   TXAC entries with the key in `TypeXmulti/txac`.
 
+## Extras
+
+Features not normally available in the arcade game, added by the Windows port.
+
+Press Esc and open **Game**. A change is used from **Reset game** or the next start.
+Each row's first choice leaves the game as it was.
+
+| Extra | What it does |
+|---|---|
+| **Language** | Japanese, English, Simplified Chinese or Traditional Chinese |
+| **Game mode** | Coins, Free play, or Rally: no coins, one fight between two players, without a clock at the team select, then game over |
+| **Difficulty** | Very easy, Easy, Normal, Hard, Very hard |
+| **Round time** | 30, 60, 99 |
+| **Select time** | 30, 45, 60: the clock at the team select |
+| **Input delay** | Normal or Reduced: attacks start a little sooner. The game warns that controls and command moves may change slightly |
+| **Continue** | Off, On |
+| **Versus limit** | Off, 3, 5, 10: fights won in a row against other players before the game ends for both |
+| **Training limit** | 5, 7, 10 minutes. For training, hold A and press Start |
+| **Control config** | Each player may choose a button layout before the team |
+| **Attract sound** | Sound while nobody plays |
+| **Coin slots** | Individual, or Common: a coin counts for both players |
+
+**In every Windows port** (Esc menu):
+- Save states: nine slots, with a picture of each (F7). They load until the
+  game is closed, on the screen they were saved on.
+- Rewind (F8; off by default) and fast forward (hold Tab).
+- Cheats from `.cht` files, and rapid fire for any button.
+- Rebindable keys and controllers.
+- Display shaders: sharp, CRT, smooth, LCD and monochrome (Vulkan only).
+
 ## Known issues
 
 None open.

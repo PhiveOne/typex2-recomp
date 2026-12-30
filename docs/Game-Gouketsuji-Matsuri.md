@@ -71,5 +71,32 @@ test menu, which is in Japanese. Layouts: [Controls](Controls.md).
     ms after the previous frame) is turned off in the core: it beat against
     RetroArch's clock (`X2_LIMITER=1` keeps it).
 
+## Extras
+
+Features not normally available in the arcade game, added by the Windows port.
+
+Press Esc and open **Game**. A change is used from **Reset game** or the next start.
+Each row's first choice leaves the game as it was.
+
+| Extra | What it does |
+|---|---|
+| **Difficulty** | 1 to 8 (4 is the game's own default) |
+| **Story rounds** | 1 round, Best of 3, Best of 5: fights against the CPU |
+| **Versus rounds** | 1 round, Best of 3, Best of 5: fights between two players |
+| **Round time** | 30, 60, 99 |
+| **Power gauge** | Empty or Full as a fight starts |
+| **Flash** | Off makes the red flashes at some K.O.s black, easier on the eyes |
+| **Free play** | Start without coins |
+
+These are for the Type X2 build of the game, not the NESiCAxLive one.
+
+**In every Windows port** (Esc menu):
+- Save states: nine slots, with a picture of each (F7). They load until the
+  game is closed, on the screen they were saved on.
+- Rewind (F8; off by default) and fast forward (hold Tab).
+- Cheats from `.cht` files, and rapid fire for any button.
+- Rebindable keys and controllers.
+- Display shaders: sharp, CRT, smooth, LCD and monochrome (Vulkan only).
+
 ## Known issues
 

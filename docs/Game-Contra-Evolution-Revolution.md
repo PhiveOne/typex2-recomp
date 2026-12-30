@@ -33,6 +33,18 @@ Start picks the character.
 - **Shaders:** a ps_1_x shader with a `nop` lost its output.
 - **Chinese text:** GBK (code page 936).
 
+## Extras
+
+Features not normally available in the arcade game, added by the Windows port.
+
+**In every Windows port** (Esc menu):
+- Save states: nine slots, with a picture of each (F7). They load until the
+  game is closed, on the screen they were saved on.
+- Rewind (F8; off by default) and fast forward (hold Tab).
+- Cheats from `.cht` files, and rapid fire for any button.
+- Rebindable keys and controllers.
+- Display shaders: sharp, CRT, smooth, LCD and monochrome (Vulkan only).
+
 ## Known issues
 
 - The test menu's COIN MECH light stays off: a coin reaches the game as a press

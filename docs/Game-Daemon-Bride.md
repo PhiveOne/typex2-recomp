@@ -33,6 +33,18 @@ Little of its own: it runs on what the three Arcana Heart games added.
 - **One thread at a time** in the function that reads the I/O board, as in
   [Arcana Heart 3](Game-Arcana-Heart-3.md).
 
+## Extras
+
+Features not normally available in the arcade game, added by the Windows port.
+
+**In every Windows port** (Esc menu):
+- Save states: nine slots, with a picture of each (F7). They load until the
+  game is closed, on the screen they were saved on.
+- Rewind (F8; off by default) and fast forward (hold Tab).
+- Cheats from `.cht` files, and rapid fire for any button.
+- Rebindable keys and controllers.
+- Display shaders: sharp, CRT, smooth, LCD and monochrome (Vulkan only).
+
 ## Known issues
 
 - Save states are large, about 230 MB in a fight.

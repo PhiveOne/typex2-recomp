@@ -42,6 +42,18 @@ opens with the test button (F2, or hold Select).
   `SetCurrentDirectoryA`, the `d3dx9d_36.dll` debug D3DX alias,
   `D3DXGetShaderVersion`.
 
+## Extras
+
+Features not normally available in the arcade game, added by the Windows port.
+
+**In every Windows port** (Esc menu):
+- Save states: nine slots, with a picture of each (F7). They load until the
+  game is closed, on the screen they were saved on.
+- Rewind (F8; off by default) and fast forward (hold Tab).
+- Cheats from `.cht` files, and rapid fire for any button.
+- Rebindable keys and controllers.
+- Display shaders: sharp, CRT, smooth, LCD and monochrome (Vulkan only).
+
 ## Known issues
 
 - The game re-uploads its palette, all nine mip levels, every frame. That's

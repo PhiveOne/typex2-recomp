@@ -43,6 +43,18 @@ input test confirms SHOT1-4 = A B C D.
   as transparent black (it read as opaque black, which drew them as black
   silhouettes).
 
+## Extras
+
+Features not normally available in the arcade game, added by the Windows port.
+
+**In every Windows port** (Esc menu):
+- Save states: nine slots, with a picture of each (F7). They load until the
+  game is closed, on the screen they were saved on.
+- Rewind (F8; off by default) and fast forward (hold Tab).
+- Cheats from `.cht` files, and rapid fire for any button.
+- Rebindable keys and controllers.
+- Display shaders: sharp, CRT, smooth, LCD and monochrome (Vulkan only).
+
 ## Known issues
 
 - On the tablet the fight start still pauses for 0.3-0.6 s, depending on the
