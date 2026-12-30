@@ -103,7 +103,7 @@ Recompiled games running on a Mac (Metal); the same games run on Android and in 
 | The King of Fighters '98 Ultimate Match | ✅ | ✅ | ✅ | [page](https://x2recomp.pablosouza.dev/Game-KOF-98-UM) |
 | The King of Fighters Maximum Impact Regulation A | ✅ | ✅ | ✅ | [page](https://x2recomp.pablosouza.dev/Game-KOF-MI-Regulation-A) |
 | Samurai Shodown: Edge of Destiny | fights run, 60 fps (SD mode) | arcade runs (scripted) | ✅ | [page](https://x2recomp.pablosouza.dev/Game-Samurai-Shodown-EoD) |
-| Gouketsuji Ichizoku Matsuri Senzo Kuyou | ✅ | ✅ | runs (scripted) | [page](https://x2recomp.pablosouza.dev/Game-Gouketsuji-Matsuri) |
+| Gouketsuji Ichizoku Matsuri Senzo Kuyou | ✅ | ✅ | ✅ | [page](https://x2recomp.pablosouza.dev/Game-Gouketsuji-Matsuri) |
 | The King of Fighters 2002 Unlimited Match | ✅ | ✅ | — | [page](https://x2recomp.pablosouza.dev/Game-KOF-2002-UM) |
 | The King of Fighters '98 Ultimate Match Final Edition | ✅ | ✅ | — | [page](https://x2recomp.pablosouza.dev/Game-KOF-98-UM-FE) |
 | Chaos Breaker | ✅ | ✅ | ✅ | [page](https://x2recomp.pablosouza.dev/Game-Chaos-Breaker) |
