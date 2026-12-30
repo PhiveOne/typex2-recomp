@@ -108,27 +108,27 @@ Recompiled games running on a Mac (Metal); the same games run on Android and in 
 | The King of Fighters '98 Ultimate Match Final Edition | ✅ | ✅ | — | [page](https://x2recomp.pablosouza.dev/Game-KOF-98-UM-FE) |
 | Chaos Breaker | ✅ | ✅ | ✅ | [page](https://x2recomp.pablosouza.dev/Game-Chaos-Breaker) |
 | Persona 4 The Ultimate in Mayonaka Arena | ✅ | ✅ | — | [page](https://x2recomp.pablosouza.dev/Game-Persona-4-Arena) |
-| Arcana Heart 2 | — | — | ✅ | |
-| Arcana Heart 2, Suggoi! | — | — | ✅ | |
-| Arcana Heart 3 | — | — | ✅ | |
-| Battle Fantasia | — | — | ✅ | |
-| Battle Gear 4 Tuned | — | — | ✅ | |
-| Contra - Evolution Revolution | — | — | ✅ | |
-| Crimzon Clover | — | — | ✅ | |
-| Daemon Bride | — | — | ✅ | |
-| Dariusburst - Another Chronicle EX | — | — | ✅ | |
-| Deathsmiles II | — | — | ✅ | |
-| GigaWing Generations | — | — | ✅ | |
-| Homura | — | — | ✅ | |
-| KOF Sky Stage | — | — | ✅ | |
-| Otomedius | — | — | ✅ | |
-| Raiden III | — | — | ✅ | |
-| Raiden IV | — | — | ✅ | |
-| Shikigami no Shiro III | — | — | ✅ | |
-| Spica Adventure | — | — | ✅ | |
-| Street Fighter IV | — | — | ✅ | |
-| Tetris The Grand Master 3 Terror Instinct | — | — | ✅ | |
-| Trouble Witches | — | — | ✅ | |
+| Arcana Heart 2 | — | — | ✅ | [page](docs/Game-Arcana-Heart-2.md) |
+| Arcana Heart 2, Suggoi! | — | — | ✅ | [page](docs/Game-Arcana-Heart-2-Suggoi.md) |
+| Arcana Heart 3 | — | — | ✅ | [page](docs/Game-Arcana-Heart-3.md) |
+| Battle Fantasia | — | — | ✅ | [page](docs/Game-Battle-Fantasia.md) |
+| Battle Gear 4 Tuned | — | — | ✅ | [page](docs/Game-Battle-Gear-4-Tuned.md) |
+| Contra - Evolution Revolution | — | — | ✅ | [page](docs/Game-Contra-Evolution-Revolution.md) |
+| Crimzon Clover | — | — | ✅ | [page](docs/Game-Crimzon-Clover.md) |
+| Daemon Bride | — | — | ✅ | [page](docs/Game-Daemon-Bride.md) |
+| Dariusburst - Another Chronicle EX | — | — | ✅ | [page](docs/Game-Dariusburst-Another-Chronicle-EX.md) |
+| Deathsmiles II | — | — | ✅ | [page](docs/Game-Deathsmiles-II.md) |
+| GigaWing Generations | — | — | ✅ | [page](docs/Game-GigaWing-Generations.md) |
+| Homura | — | — | ✅ | [page](docs/Game-Homura.md) |
+| KOF Sky Stage | — | — | ✅ | [page](docs/Game-KOF-Sky-Stage.md) |
+| Otomedius | — | — | ✅ | [page](docs/Game-Otomedius.md) |
+| Raiden III | — | — | ✅ | [page](docs/Game-Raiden-III.md) |
+| Raiden IV | — | — | ✅ | [page](docs/Game-Raiden-IV.md) |
+| Shikigami no Shiro III | — | — | ✅ | [page](docs/Game-Shikigami-no-Shiro-III.md) |
+| Spica Adventure | — | — | ✅ | [page](docs/Game-Spica-Adventure.md) |
+| Street Fighter IV | — | — | ✅ | [page](docs/Game-Street-Fighter-IV.md) |
+| Tetris The Grand Master 3 Terror Instinct | — | — | ✅ | [page](docs/Game-Tetris-The-Grand-Master-3.md) |
+| Trouble Witches | — | — | ✅ | [page](docs/Game-Trouble-Witches.md) |
 
 ✅ playable start to finish. Android is tested on a Samsung Galaxy Tab A11
 (Helio G99, Mali-G57), where these games run at 60 fps. The Windows column

@@ -71,9 +71,12 @@ const DOWNLOAD: Record<string, string> = { de: "Download", es: "Descargar", fr: 
  *  the translated sidebars link to them. tools/docs_i18n.sh skips them too. */
 const ENGLISH_ONLY = ["Changelog.md", "Third-Party.md", "Contributors.md"];
 
+/** The pages of the Windows ports, in English only: they don't hold the translations back. */
+const WINDOWS_PORTS = ["Game-Arcana-Heart-2.md", "Game-Arcana-Heart-2-Suggoi.md", "Game-Arcana-Heart-3.md", "Game-Battle-Fantasia.md", "Game-Battle-Gear-4-Tuned.md", "Game-Contra-Evolution-Revolution.md", "Game-Crimzon-Clover.md", "Game-Daemon-Bride.md", "Game-Dariusburst-Another-Chronicle-EX.md", "Game-Deathsmiles-II.md", "Game-GigaWing-Generations.md", "Game-Homura.md", "Game-KOF-Sky-Stage.md", "Game-Otomedius.md", "Game-Raiden-III.md", "Game-Raiden-IV.md", "Game-Shikigami-no-Shiro-III.md", "Game-Spica-Adventure.md", "Game-Street-Fighter-IV.md", "Game-Tetris-The-Grand-Master-3.md", "Game-Trouble-Witches.md"];
+
 /** The languages on the site: those with every English page translated. A language still being
  *  translated stays in its folder, out of the site, until its last page is there. */
-const pages = readdirSync(docs).filter((f) => f.endsWith(".md") && !ENGLISH_ONLY.includes(f));
+const pages = readdirSync(docs).filter((f) => f.endsWith(".md") && !ENGLISH_ONLY.includes(f) && !WINDOWS_PORTS.includes(f));
 const translated = Object.keys(LANGS).filter((l) => pages.every((p) => existsSync(`${docs}/${l}/${p}`)));
 const unfinished = Object.keys(LANGS).filter((l) => !translated.includes(l));
 const locales: Record<string, LocaleSpecificConfig<DefaultTheme.Config> & { label: string }> = {
