@@ -95,22 +95,27 @@ Recompiled games running on a Mac (Metal); the same games run on Android and in 
 | Game | Android | macOS | Windows | |
 |---|---|---|---|---|
 | The King of Fighters XII | ✅ | ✅ | — | [page](https://x2recomp.pablosouza.dev/Game-KOF-XII) |
-| The King of Fighters XIII | ✅ | ✅ | — | [page](https://x2recomp.pablosouza.dev/Game-KOF-XIII) |
+| The King of Fighters XIII | ✅ | ✅ | ✅ | [page](https://x2recomp.pablosouza.dev/Game-KOF-XIII) |
 | The King of Fighters XIII Climax | ✅ | ✅ | — | [page](https://x2recomp.pablosouza.dev/Game-KOF-XIII-Climax) |
 | Super Street Fighter IV Arcade Edition | ✅ | ✅ | ✅ | [page](https://x2recomp.pablosouza.dev/Game-SSF4-AE) |
-| BlazBlue: Continuum Shift | ✅ | ✅ | — | [page](https://x2recomp.pablosouza.dev/Game-BlazBlue-CS) |
-| BlazBlue: Calamity Trigger | ✅ | ✅ | — | [page](https://x2recomp.pablosouza.dev/Game-BlazBlue-CT) |
+| BlazBlue: Continuum Shift | ✅ | ✅ | ✅ | [page](https://x2recomp.pablosouza.dev/Game-BlazBlue-CS) |
+| BlazBlue: Calamity Trigger | ✅ | ✅ | ✅ | [page](https://x2recomp.pablosouza.dev/Game-BlazBlue-CT) |
 | The King of Fighters '98 Ultimate Match | ✅ | ✅ | ✅ | [page](https://x2recomp.pablosouza.dev/Game-KOF-98-UM) |
-| The King of Fighters Maximum Impact Regulation A | ✅ | ✅ | — | [page](https://x2recomp.pablosouza.dev/Game-KOF-MI-Regulation-A) |
+| The King of Fighters Maximum Impact Regulation A | ✅ | ✅ | ✅ | [page](https://x2recomp.pablosouza.dev/Game-KOF-MI-Regulation-A) |
 | Samurai Shodown: Edge of Destiny | fights run, 60 fps (SD mode) | arcade runs (scripted) | ✅ | [page](https://x2recomp.pablosouza.dev/Game-Samurai-Shodown-EoD) |
-| Gouketsuji Ichizoku Matsuri Senzo Kuyou | ✅ | ✅ | — | [page](https://x2recomp.pablosouza.dev/Game-Gouketsuji-Matsuri) |
+| Gouketsuji Ichizoku Matsuri Senzo Kuyou | ✅ | ✅ | runs (scripted) | [page](https://x2recomp.pablosouza.dev/Game-Gouketsuji-Matsuri) |
 | The King of Fighters 2002 Unlimited Match | ✅ | ✅ | — | [page](https://x2recomp.pablosouza.dev/Game-KOF-2002-UM) |
 | The King of Fighters '98 Ultimate Match Final Edition | ✅ | ✅ | — | [page](https://x2recomp.pablosouza.dev/Game-KOF-98-UM-FE) |
-| Chaos Breaker | ✅ | ✅ | — | [page](https://x2recomp.pablosouza.dev/Game-Chaos-Breaker) |
+| Chaos Breaker | ✅ | ✅ | ✅ | [page](https://x2recomp.pablosouza.dev/Game-Chaos-Breaker) |
 | Persona 4 The Ultimate in Mayonaka Arena | ✅ | ✅ | — | [page](https://x2recomp.pablosouza.dev/Game-Persona-4-Arena) |
+| Arcana Heart 2 | — | — | ✅ | |
+| Arcana Heart 2, Suggoi! | — | — | ✅ | |
+| Arcana Heart 3 | — | — | ✅ | |
+| Battle Fantasia | — | — | ✅ | |
 | Battle Gear 4 Tuned | — | — | ✅ | |
 | Contra - Evolution Revolution | — | — | ✅ | |
 | Crimzon Clover | — | — | ✅ | |
+| Daemon Bride | — | — | ✅ | |
 | Dariusburst - Another Chronicle EX | — | — | ✅ | |
 | Deathsmiles II | — | — | ✅ | |
 | GigaWing Generations | — | — | ✅ | |
