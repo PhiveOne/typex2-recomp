@@ -108,6 +108,22 @@ Recompiled games running on a Mac (Metal); the same games run on Android and in 
 | The King of Fighters '98 Ultimate Match Final Edition | ✅ | ✅ | — | [page](https://x2recomp.pablosouza.dev/Game-KOF-98-UM-FE) |
 | Chaos Breaker | ✅ | ✅ | — | [page](https://x2recomp.pablosouza.dev/Game-Chaos-Breaker) |
 | Persona 4 The Ultimate in Mayonaka Arena | ✅ | ✅ | — | [page](https://x2recomp.pablosouza.dev/Game-Persona-4-Arena) |
+| Battle Gear 4 Tuned | — | — | ✅ | |
+| Contra - Evolution Revolution | — | — | ✅ | |
+| Crimzon Clover | — | — | ✅ | |
+| Dariusburst - Another Chronicle EX | — | — | ✅ | |
+| Deathsmiles II | — | — | ✅ | |
+| GigaWing Generations | — | — | ✅ | |
+| Homura | — | — | ✅ | |
+| KOF Sky Stage | — | — | ✅ | |
+| Otomedius | — | — | ✅ | |
+| Raiden III | — | — | ✅ | |
+| Raiden IV | — | — | ✅ | |
+| Shikigami no Shiro III | — | — | ✅ | |
+| Spica Adventure | — | — | ✅ | |
+| Street Fighter IV | — | — | ✅ | |
+| Tetris The Grand Master 3 Terror Instinct | — | — | ✅ | |
+| Trouble Witches | — | — | ✅ | |
 
 ✅ playable start to finish. Android is tested on a Samsung Galaxy Tab A11
 (Helio G99, Mali-G57), where these games run at 60 fps. The Windows column
