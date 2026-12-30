@@ -71,6 +71,19 @@ Each row's first choice leaves the game as it was.
 | **Voices** | Japanese or English, apart from the text: also the announcer, the rivals' lines and the endings |
 | **Language** | Japanese or English |
 | **Free play** | Start without coins |
+| **Difficulty** | 1 to 8 |
+| **Damage** | Light, Normal, Heavy, Heaviest |
+| **Super charge** | 50%, 100%, 150%, 200%: how fast the Super Combo gauge fills |
+| **Ultra charge** | 50%, 100%, 150%, 200%: how fast the Ultra Combo gauge fills |
+| **Clock speed** | Slow, Normal, Fast, Fastest: the round's clock |
+| **CPU rounds** | 1, 3, 5, 7: the most rounds in a fight against the CPU |
+| **Versus rounds** | 1, 3, 5, 7: the most rounds in a fight between two players |
+| **Win limit** | Off, 1, 3, 5, 10, 20, 30: fights won in a row against other players before the game ends for both |
+| **Continue** | Off, On |
+| **Bonus stages** | Off, On: two in arcade mode, between the fights against the CPU. They are off from the factory, and the test menu only lets them be changed for events |
+| **Fight music** | Stage: the stage's own. Fighter: a fighter's theme |
+| **Announcer** | Off, On |
+| **Attract sound** | Off, Half, On: sound while nobody plays |
 | **Link play** | Two PCs with the same game on the same network play against each other, as linked cabinets did. Choose Master on one and Slave on the other, then Reset game on both. Save states, rewind, fast forward and cheats are off while it is on |
 
 **In every Windows port**, on the other pages of the Esc menu:
