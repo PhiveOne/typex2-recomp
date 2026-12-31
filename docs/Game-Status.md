@@ -44,7 +44,7 @@ Mali-G57 MC2) for Android.
 | The King of Fighters: Maximum Impact Regulation A | Type X2 | 2007 | `kofmira` | Playable | Playable | Fights at 60 fps (scripted) | [KOF MI Regulation A](Game-KOF-MI-Regulation-A.md) |
 | Samurai Shodown: Edge of Destiny | Type X2 | 2008 | `sse` | Arcade runs (scripted: wins, losses, continue) | Fights run, 60 fps (SD mode) | Fights at 60 fps (scripted) | [Samurai Shodown EoD](Game-Samurai-Shodown-EoD.md) |
 | Gouketsuji Ichizoku Matsuri Senzo Kuyou | Type X2 (NESiCAxLive) | 2012 | `goketsuji` | Playable | Playable | not tested | [Gouketsuji Matsuri](Game-Gouketsuji-Matsuri.md) |
-| The King of Fighters 2002 Unlimited Match | Type X2 (NESiCAxLive) | 2011 | `kof2002um` | Playable | Playable | not tested | [KOF 2002 UM](Game-KOF-2002-UM.md) |
+| The King of Fighters 2002 Unlimited Match | Type X2 (NESiCAxLive) | 2011 | `kof2002um` | Playable | Playable | Playable | [KOF 2002 UM](Game-KOF-2002-UM.md) |
 | The King of Fighters '98 Ultimate Match Final Edition | Type X2 (NESiCAxLive) | 2011 | `kof98umfe` | Playable | Playable | not tested | [KOF '98 UM FE](Game-KOF-98-UM-FE.md) |
 | Chaos Breaker | Type X | 2004 | `chaosbreaker` | Playable | Playable | not tested | [Chaos Breaker](Game-Chaos-Breaker.md) |
 | Persona 4 The Ultimate in Mayonaka Arena | Type X2 (NESiCAxLive) | 2012 | `p4u` | Playable | Playable | not tested | [Persona 4 Arena](Game-Persona-4-Arena.md) |

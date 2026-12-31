@@ -69,6 +69,41 @@ test switch (F2, or hold Select). [Controls](Controls.md).
   mode crashed after about two and a half minutes (found with KOF '98 UM Final
   Edition, built the same way: [its page](Game-KOF-98-UM-FE.md)).
 
+## Extras
+
+Features not normally available in the arcade game, added by the Windows port.
+
+These are in the port's menu, under **GAME**: press Esc to open it. A change is used from **Reset game** or the next start.
+Each row's first choice leaves the game as it was.
+
+| Extra | What it does |
+|---|---|
+| **Secret characters** | All bosses: a row of seven under the character select screen's others, for both players and in teams: Goenitz, Krizalid, Clone Zero, Omega Rugal, Zero, Igniz and Geese. Go up from the top row to reach it. The arcade game itself never opens them for play |
+| **Language** | Japanese or English |
+| **Free play** | Start without coins |
+| **Game mode** | Team: three fighters each. Single, 1, 3 or 5: one fighter each, in fights of so many rounds |
+| **Difficulty** | 1 to 8. At 8 the CPU's fighters also take less damage and you more |
+| **Round time** | 30, 60, 99, No limit |
+| **Power gauge** | Normal, Full start, Always full |
+| **Defence** | 1 (the most damage) to 8 (the least). Not used against the CPU at difficulty 8 |
+| **Blood** | Off, On |
+| **Flash** | Off, On: the screen flashes at strong moves |
+| **Event mode** | Off, On: for tournaments. One Start begins a fight between two players, without coins |
+| **Win limit** | Off, 5, 10, 15, 20, 25, 30: fights won in a row against other players before the game ends for both |
+| **Attract sound** | Off, On: sound while nobody plays |
+| **Music volume, Effects volume** | 0 to 7, the game's own levels (4 from the factory) |
+| **Coin slots** | Individual, Common: a coin counts for both players |
+
+**In every Windows port**, on the other pages of the Esc menu:
+- **SYSTEM:** save states, nine slots with a picture of each (F7). They load
+  until the game is closed, on the screen they were saved on. Also rewind (F8;
+  off by default).
+- **CHEATS:** cheats from `.cht` files.
+- **CONTROLS:** rebindable keys and controllers, and rapid fire.
+- **GRAPHICS:** display shaders: sharp, CRT, smooth, LCD and monochrome (Vulkan
+  only).
+- Fast forward: hold Tab.
+
 ## Known issues
 
 - The boot screen reports that NESiCA's exclusive control couldn't be
