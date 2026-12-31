@@ -94,7 +94,7 @@ Recompiled games running on a Mac (Metal); the same games run on Android and in 
 
 | Game | Android | macOS | Windows | |
 |---|---|---|---|---|
-| The King of Fighters XII | ✅ | ✅ | — | [page](https://x2recomp.pablosouza.dev/Game-KOF-XII) |
+| The King of Fighters XII | ✅ | ✅ | ✅ | [page](docs/Game-KOF-XII.md) |
 | The King of Fighters XIII | ✅ | ✅ | ✅ | [page](docs/Game-KOF-XIII.md) |
 | The King of Fighters XIII Climax | ✅ | ✅ | ✅ | [page](docs/Game-KOF-XIII-Climax.md) |
 | Super Street Fighter IV Arcade Edition | ✅ | ✅ | ✅ | [page](docs/Game-SSF4-AE.md) |
