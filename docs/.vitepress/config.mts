@@ -72,7 +72,7 @@ const DOWNLOAD: Record<string, string> = { de: "Download", es: "Descargar", fr: 
 const ENGLISH_ONLY = ["Changelog.md", "Third-Party.md", "Contributors.md"];
 
 /** The pages of the Windows ports, in English only: they don't hold the translations back. */
-const WINDOWS_PORTS = ["Game-Arcana-Heart-2.md", "Game-Arcana-Heart-2-Suggoi.md", "Game-Arcana-Heart-3.md", "Game-Battle-Fantasia.md", "Game-Battle-Gear-4-Tuned.md", "Game-Contra-Evolution-Revolution.md", "Game-Crimzon-Clover.md", "Game-Daemon-Bride.md", "Game-Dariusburst-Another-Chronicle-EX.md", "Game-Deathsmiles-II.md", "Game-GigaWing-Generations.md", "Game-Homura.md", "Game-KOF-Sky-Stage.md", "Game-Otomedius.md", "Game-Raiden-III.md", "Game-Raiden-IV.md", "Game-Shikigami-no-Shiro-III.md", "Game-Spica-Adventure.md", "Game-Street-Fighter-IV.md", "Game-Tetris-The-Grand-Master-3.md", "Game-Trouble-Witches.md"];
+const WINDOWS_PORTS = ["Game-Arcana-Heart-2.md", "Game-Arcana-Heart-2-Suggoi.md", "Game-Arcana-Heart-3.md", "Game-Battle-Fantasia.md", "Game-Battle-Gear-4-Tuned.md", "Game-Contra-Evolution-Revolution.md", "Game-Crimzon-Clover.md", "Game-Daemon-Bride.md", "Game-Dariusburst-Another-Chronicle-EX.md", "Game-Deathsmiles-II.md", "Game-GigaWing-Generations.md", "Game-Half-Life-2-Survivor.md", "Game-Homura.md", "Game-KOF-Sky-Stage.md", "Game-Otomedius.md", "Game-Raiden-III.md", "Game-Raiden-IV.md", "Game-Shikigami-no-Shiro-III.md", "Game-Spica-Adventure.md", "Game-Street-Fighter-IV.md", "Game-Tetris-The-Grand-Master-3.md", "Game-Trouble-Witches.md"];
 
 /** The languages on the site: those with every English page translated. A language still being
  *  translated stays in its folder, out of the site, until its last page is there. */

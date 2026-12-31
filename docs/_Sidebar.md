@@ -34,6 +34,7 @@
 - [Dariusburst ACEX](Game-Dariusburst-Another-Chronicle-EX.md)
 - [Deathsmiles II](Game-Deathsmiles-II.md)
 - [GigaWing Generations](Game-GigaWing-Generations.md)
+- [Half-Life 2 Survivor](Game-Half-Life-2-Survivor.md)
 - [Homura](Game-Homura.md)
 - [KOF Sky Stage](Game-KOF-Sky-Stage.md)
 - [Otomedius](Game-Otomedius.md)
