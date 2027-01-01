@@ -1,19 +1,15 @@
 # Samurai Shodown: Edge of Destiny
 
-![Samurai Shodown: Edge of Destiny, running in typex2-recomp](images/sse.jpg)
+![Samurai Shodown: Edge of Destiny, running in typex2-recomp](images/sse-title.jpg)
 
-Samurai Shodown: Edge of Destiny (サムライスピリッツ閃, *Samurai Spirits
-Sen*), SNK Playmore, 2008, Taito Type X2. `games/sse`.
-
-**Status: fights run** (macOS and Android, scripted input). Attract mode with
-its movies, coin and start, character select, the story screens and fights
-all run, with the stages, the toon-shaded fighters and their shadows
-rendered: at 60 fps in the game's HD mode (1280×720) on macOS, and at 60 fps
-in its SD mode (640×480) on the Android test tablet, in the app and in
-RetroArch. In the launcher and the Android app. A scripted arcade run (EASY,
-one round) on macOS won two fights, lost the third, continued, picked the
-character again and fought on; the later stages, the boss and the endings
-are not reached by a script and wait for a real playthrough.
+| | |
+|---|---|
+| Board | Type X2 (2008, SNK Playmore); サムライスピリッツ閃, *Samurai Spirits Sen* |
+| `games/` id | `sse` |
+| Status | **Playable** on Windows. **Fights run** on macOS, in the Android app and in RetroArch (scripted input): attract mode with its movies, coin / start, character select, the story screens and fights, at 60 fps in HD on macOS and in SD on the Android test tablet. The later stages, the boss and the endings are not reached by a script. |
+| Executable | `game.exe`, not `launcher.exe` (data in `Bin/`, `Shader/`) |
+| Tested SHA-256 | `8a004756dc9ee6807738275e0fe247d14339265cb72b98008dc4bfc71555e3ab` (`game.exe`, Windows port) |
+| Resolutions | 1280×720 (HD); 640×480 (SD, a 4:3 picture) |
 
 ## Controls
 
@@ -135,3 +131,4 @@ Features not normally available in the arcade game, added by the Windows port.
   [#12](https://github.com/PabloVSouza/typex2-recomp/issues/12)): in arcade mode
   the dialogue of the cutscene after the second stage cuts out and comes back when
   the fight starts. Not reproduced yet.
+- Windows: save states do not work while a movie plays.

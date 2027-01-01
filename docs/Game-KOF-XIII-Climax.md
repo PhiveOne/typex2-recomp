@@ -1,13 +1,14 @@
 # The King of Fighters XIII Climax
 
-![The King of Fighters XIII Climax, running in typex2-recomp](images/kof13cl.jpg)
+![The King of Fighters XIII Climax, running in typex2-recomp](images/kof13cl-title.jpg)
 
 | | |
 |---|---|
 | Board | Type X2 (2012, SNK Playmore) |
 | `games/` id | `kof13cl` |
-| Status | **Playable** on macOS, the Android app and RetroArch on Android |
+| Status | **Playable** on macOS, the Android app, RetroArch on Android and Windows |
 | Executable | `game.exe` (data in `media.kof`, keys in `TypeXmulti/`) |
+| Tested SHA-256 | `410566560f6cd9ceb1c8cb6e6e5d57a0e26c785694c6884e69ca9be51e98fbb5` (`game.exe`, Windows port) |
 | Resolutions | 640×480 (the 16:9 picture between bars) |
 
 ## Controls
@@ -38,7 +39,7 @@ Same panel as [KOF XII](Game-KOF-XII.md).
 
 Features not normally available in the arcade game, added by the Windows port.
 
-These are in the port's menu, under **GAME**: press Esc to open it. A change is used from **Reset game** or the next start.
+These are in the port's menu, under **Game options**: press Esc to open it. A change is used from **Reset game** or the next start.
 Each row's first choice leaves the game as it was.
 
 | Extra | What it does |
@@ -68,4 +69,4 @@ Each row's first choice leaves the game as it was.
 
 ## Known issues
 
-None open.
+- Windows: save states do not work while a movie plays.

@@ -1,13 +1,14 @@
 # The King of Fighters: Maximum Impact Regulation A
 
-![The King of Fighters: Maximum Impact Regulation A, running in typex2-recomp](images/kofmira.jpg)
+![The King of Fighters: Maximum Impact Regulation A, running in typex2-recomp](images/kofmira-title.jpg)
 
 | | |
 |---|---|
 | Board | Type X2 (2007, SNK Playmore) |
 | `games/` id | `kofmira` |
-| Status | **Playable** on macOS and in the Android app: opening movie, attract demo, test menu, character select and fights. In RetroArch, fights (scripted: three characters, colours and order) at 60 fps. |
+| Status | **Playable** on macOS and in the Android app: opening movie, attract demo, test menu, character select and fights. In RetroArch, fights (scripted: three characters, colours and order) at 60 fps. **Playable** on Windows. |
 | Executable | `game.exe` (PE32, 28 MB image; RenderWare engine; data in `data/`, `diskimg/`) |
+| Tested SHA-256 | `235ebfa08770801d4deefe597c7bf4267017da0545fa9dbd2d0a644a12490f8a` (`game.exe`, Windows port) |
 | Resolutions | 640×480 |
 
 ## Controls

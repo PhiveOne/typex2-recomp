@@ -1,6 +1,6 @@
 # The King of Fighters XII
 
-![The King of Fighters XII, running in typex2-recomp](images/kof12.jpg)
+![The King of Fighters XII, running in typex2-recomp](images/kof12-title.jpg)
 
 | | |
 |---|---|
@@ -8,6 +8,7 @@
 | `games/` id | `kof12` |
 | Status | **Playable** on macOS, the Android app, RetroArch on Android and Windows |
 | Executable | `game.exe` (data in `gamediskimg.arc`, `media/`) |
+| Tested SHA-256 | `507e057466fd517da90dd19e0fd741d6b630656a352e62570603127f1c8ef395` (`Game.exe`, Windows port) |
 | Resolutions | 1280×720 (HD); 640×480 (SD: the 16:9 picture between bars) |
 
 ## Controls
@@ -32,7 +33,7 @@ The first game of the project, so most of the runtime started here:
 
 Features not normally available in the arcade game, added by the Windows port.
 
-These are in the port's menu, under **GAME**: press Esc to open it. A change is used from **Reset game** or the next start.
+These are in the port's menu, under **Game options**: press Esc to open it. A change is used from **Reset game** or the next start.
 Each row's first choice leaves the game as it was.
 
 | Extra | What it does |
@@ -64,4 +65,4 @@ them, so one of the 20 real fighters takes their place.
 
 ## Known issues
 
-None open.
+- Windows: save states do not work while a movie plays.

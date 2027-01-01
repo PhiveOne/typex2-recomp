@@ -1,13 +1,14 @@
 # The King of Fighters XIII
 
-![The King of Fighters XIII, running in typex2-recomp](images/kof13.jpg)
+![The King of Fighters XIII, running in typex2-recomp](images/kof13-title.jpg)
 
 | | |
 |---|---|
 | Board | Type X2 (2010, SNK Playmore) |
 | `games/` id | `kof13` |
-| Status | **Playable** on macOS, the Android app and RetroArch on Android |
+| Status | **Playable** on macOS, the Android app, RetroArch on Android and Windows |
 | Executable | `game.exe` (unpacked data folders: `bg/`, `fighter/`, `ui/`, ...) |
+| Tested SHA-256 | `dd8bd3670534965cc4df4fe52bbb20aefb4f11162856ab0957969f3c83969021` (`game.exe`, Windows port) |
 | Resolutions | 1280×768 |
 
 ## Controls
@@ -29,7 +30,7 @@ SHOT2 and SHOT5 (checked in XIII's order select).
 
 Features not normally available in the arcade game, added by the Windows port.
 
-These are in the port's menu, under **GAME**: press Esc to open it. A change is used from **Reset game** or the next start.
+These are in the port's menu, under **Game options**: press Esc to open it. A change is used from **Reset game** or the next start.
 Each row's first choice leaves the game as it was.
 
 | Extra | What it does |
@@ -61,4 +62,4 @@ Each row's first choice leaves the game as it was.
 
 ## Known issues
 
-- None known.
+- Windows: save states do not work while a movie plays.

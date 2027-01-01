@@ -1,13 +1,14 @@
 # The King of Fighters '98 Ultimate Match
 
-![The King of Fighters '98 Ultimate Match, running in typex2-recomp](images/kof98um.jpg)
+![The King of Fighters '98 Ultimate Match, running in typex2-recomp](images/kof98um-title.jpg)
 
 | | |
 |---|---|
 | Board | Type X (2008, SNK Playmore): the first Type X game in the project |
 | `games/` id | `kof98um` |
-| Status | **Playable** on macOS and in RetroArch on Android: attract mode, coin / start, team select and fights with full stages and sound; 60 fps on the test tablet (worst pause about 120 ms over a 5-minute run). The Android app runs a scripted fight at 60 fps. |
+| Status | **Playable** on macOS and in RetroArch on Android: attract mode, coin / start, team select and fights with full stages and sound; 60 fps on the test tablet (worst pause about 120 ms over a 5-minute run). The Android app runs a scripted fight at 60 fps. **Playable** on Windows. |
 | Executable | `launcher.exe`. The runtime looks for `game.exe`, then `launcher.exe`. |
+| Tested SHA-256 | `34df7228c337bfc37bce881bef384a5bc15136b28c2fd7651c3f99fa03d507fa` (`launcher.exe`, Windows port) |
 | Resolutions | 640×480 |
 
 ## Controls

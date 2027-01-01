@@ -1,6 +1,6 @@
 # Ikaruga
 
-![Ikaruga, running in taitox2-recomp](images/ikaruga.jpg)
+![Ikaruga, running in taitox2-recomp](images/ikaruga-title.jpg)
 
 | | |
 |---|---|
@@ -43,7 +43,7 @@ and Start goes back. A changed page asks whether to save, and starts on No
 
 Features not normally available in the arcade game, added by the Windows port.
 
-These are in the port's menu, under **GAME**: press Esc to open it. A change is used from **Reset game** or the next start.
+These are in the port's menu, under **Game options**: press Esc to open it. A change is used from **Reset game** or the next start.
 Each row's first choice leaves the game as it was.
 
 | Extra | What it does |

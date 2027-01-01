@@ -1,13 +1,14 @@
 # Chaos Breaker
 
-![Chaos Breaker, running in typex2-recomp](images/chaosbreaker.jpg)
+![Chaos Breaker, running in typex2-recomp](images/chaosbreaker-title.jpg)
 
 | | |
 |---|---|
 | Board | Type X (Taito, 2004; this build: version 2.02A, 2004/12/07) |
 | `games/` id | `chaosbreaker` |
-| Status | **Playable** on macOS and in the Android app: attract mode, coin / start, How to Play, character and order select, fights, the test menu. Fights run at 60 fps on the test tablet (about 2.5 ms of game work a frame); RetroArch not tested yet. |
+| Status | **Playable** on macOS and in the Android app: attract mode, coin / start, How to Play, character and order select, fights, the test menu. Fights run at 60 fps on the test tablet (about 2.5 ms of game work a frame); RetroArch not tested yet. **Playable** on Windows. |
 | Executable | `game.exe` (the `dinput8.dll` and `Detoured.dll` some dumps carry are ignored) |
+| Tested SHA-256 | `9623289839f6a558fa3c8d904107600da7c4440867065c99e24bbb9db51194b1` (`game.exe`, Windows port) |
 | Resolutions | 640×480 |
 
 ## Controls
@@ -40,7 +41,7 @@ Very little: the first game from Taito's own engine, and the oldest one here.
 
 Features not normally available in the arcade game, added by the Windows port.
 
-These are in the port's menu, under **GAME**: press Esc to open it. A change is used from **Reset game** or the next start.
+These are in the port's menu, under **Game options**: press Esc to open it. A change is used from **Reset game** or the next start.
 
 | Extra | What it does |
 |---|---|
@@ -55,3 +56,10 @@ These are in the port's menu, under **GAME**: press Esc to open it. A change is 
 - **GRAPHICS:** display shaders: sharp, CRT, smooth, LCD and monochrome (Vulkan
   only).
 - Fast forward: hold Tab.
+
+## Known issues
+
+- The music's instruments can differ from the cabinet's: they come from a free
+  SoundFont.
+- Windows: after loading a save state the music goes on where it was, but notes
+  held at that moment stay silent until the next ones.

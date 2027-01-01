@@ -1,13 +1,14 @@
 # Super Street Fighter IV Arcade Edition
 
-![Super Street Fighter IV Arcade Edition, running in typex2-recomp](images/ssf4ae.jpg)
+![Super Street Fighter IV Arcade Edition, running in typex2-recomp](images/ssf4ae-title.jpg)
 
 | | |
 |---|---|
 | Board | Type X2 (2010, Capcom) |
 | `games/` id | `ssf4ae` |
-| Status | **Playable** on macOS. **Playable** in RetroArch on Android: 60 fps with Vulkan (GPU about 12 ms a frame in fights on the Galaxy Tab A11). The Android app isn't tested. |
+| Status | **Playable** on macOS. **Playable** in RetroArch on Android: 60 fps with Vulkan (GPU about 12 ms a frame in fights on the Galaxy Tab A11). The Android app isn't tested. **Playable** on Windows. |
 | Executable | `game.exe` |
+| Tested SHA-256 | `b708fe70576c1ac21a45b8bad266521fa6c26d6f90b16f63e4bfec54dde44f5e` (`launcher.exe`, Windows port) |
 | Resolutions | 1280×720 (HD); 640×480 (SD, a 4:3 picture) |
 
 ## Controls
@@ -62,7 +63,7 @@ X2_PAD=l1=123,west=1,north=2,r1=3,l2=456,south=4,east=5,r2=6
 
 Features not normally available in the arcade game, added by the Windows port.
 
-These are in the port's menu, under **GAME**: press Esc to open it. A change is used from **Reset game** or the next start.
+These are in the port's menu, under **Game options**: press Esc to open it. A change is used from **Reset game** or the next start.
 Each row's first choice leaves the game as it was.
 
 | Extra | What it does |
@@ -102,9 +103,10 @@ Each row's first choice leaves the game as it was.
 - Only the final version (2012, 1.1) is supported. Early builds such as v1.0 Export encrypt
   their data files (TXAC) with a key the launcher doesn't fetch, and stop at
   "Initializing..." ([#11](https://github.com/PabloVSouza/typex2-recomp/issues/11)).
-- Link play is off: this is the stand-alone build.
+- Link play works in the Windows port only (see [Extras](#extras)); elsewhere it is off.
 - The opening movie's separate English audio track is not in this build's files.
 - RetroArch on Android: MP+MK (Focus Attack) and throws need RetroArch's *Input Block Timeout*
   at 2 ms. At its default of 0, a stick that reports both buttons in the same instant reaches the
   core with them 16-31 ms apart (`X2_PADLOG=1` against `getevent`), which the game takes as two
   presses ([details](Android-and-RetroArch.md#the-retroarch-core)).
+- Windows: save states do not work while a movie plays.

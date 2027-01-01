@@ -1,13 +1,14 @@
 # Persona 4 The Ultimate in Mayonaka Arena
 
-![Persona 4 The Ultimate in Mayonaka Arena, running in typex2-recomp](images/p4u.jpg)
+![Persona 4 The Ultimate in Mayonaka Arena, running in typex2-recomp](images/p4u-title.jpg)
 
 | | |
 |---|---|
 | Board | Type X2, NESiCAxLive (Atlus / Arc System Works; this build: version 1.03, 2012/9/20) |
 | `games/` id | `p4u` |
-| Status | **Playable** on macOS and in the Android app: attract mode with its movies, title, coin / start, character select, colour select, fights with sound, the test menu. Fights run at 60 fps on the test tablet (about 8.5 ms of game work a frame); RetroArch not tested yet. |
+| Status | **Playable** on macOS and in the Android app: attract mode with its movies, title, coin / start, character select, colour select, fights with sound, the test menu. Fights run at 60 fps on the test tablet (about 8.5 ms of game work a frame); RetroArch not tested yet. **Playable** on Windows. |
 | Executable | `game.exe` (TeknoParrot-format dumps work) |
+| Tested SHA-256 | `c05040a80dc4573dc5b6aee436175f7afffdfacf688cb10659f33c7f803d0326` (`game.exe`, Windows port) |
 | Resolutions | 1280×768 (HD); 640×480 (SD: the 5:3 picture between bars) |
 | Needs | its decryption key: the launcher fetches it into `TypeXmulti/txac/` ([Launcher](Launcher.md#decryption-keys)) |
 
@@ -49,7 +50,7 @@ Select). [Controls](Controls.md).
 
 Features not normally available in the arcade game, added by the Windows port.
 
-These are in the port's menu, under **GAME**: press Esc to open it. A change is used from **Reset game** or the next start.
+These are in the port's menu, under **Game options**: press Esc to open it. A change is used from **Reset game** or the next start.
 Each row's first choice leaves the game as it was.
 
 | Extra | What it does |
@@ -82,3 +83,4 @@ Each row's first choice leaves the game as it was.
 - Its own fonts (FOT-NewRodinPro, FOT-Skip) are not in the dump: menu text uses
   a system font.
 - XACT: RPC curves, DSP effects and music transitions are not done yet.
+- Windows: save states do not work while a movie plays.

@@ -37,14 +37,14 @@ with an I/O board of its own.
   answered 44100 where DirectSound refuses, and the 16 kHz effects played 2.76
   times too fast.
 - **Fast start.** The game loads its 2154 sounds one a frame, about 40 seconds
-  on the board and about 5 here. Esc menu, GAME > Fast start turns that off for
+  on the board and about 5 here. Esc menu, Game options > Fast start turns that off for
   the board's own pace.
 
 ## Extras
 
 Features not normally available in the arcade game, added by the Windows port.
 
-These are in the port's menu, under **GAME**: press Esc to open it.
+These are in the port's menu, under **Game options**: press Esc to open it.
 
 | Extra | What it does |
 |---|---|

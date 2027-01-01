@@ -1,13 +1,14 @@
 # Gouketsuji Ichizoku Matsuri Senzo Kuyou
 
-![Gouketsuji Ichizoku Matsuri Senzo Kuyou, running in typex2-recomp](images/goketsuji.jpg)
+![Gouketsuji Ichizoku Matsuri Senzo Kuyou, running in typex2-recomp](images/goketsuji-title.jpg)
 
 | | |
 |---|---|
 | Board | Type X2, NESiCAxLive (Atlus / Noise Factory; this build: version 1.0.1, 2011/12/1) |
 | `games/` id | `goketsuji` |
-| Status | **Playable** on macOS and in the Android app: attract mode with its opening movie, coin / start, character select, fights with sound, and the test menu. Fights run at 60 fps on the test tablet, in the app and in the RetroArch core (a scripted fight there). |
+| Status | **Playable** on macOS and in the Android app: attract mode with its opening movie, coin / start, character select, fights with sound, and the test menu. Fights run at 60 fps on the test tablet, in the app and in the RetroArch core (a scripted fight there). **Playable** on Windows. |
 | Executable | `Game.exe` (the runtime and the launcher find it whatever its case). |
+| Tested SHA-256 | `9006218aa1b6c140946a525c243e600f8439c61c0232aec5123203f8085ba23a` (`game.exe`, Windows port) |
 | Resolutions | 640×480 |
 
 ## Controls
@@ -75,7 +76,7 @@ test menu, which is in Japanese. Layouts: [Controls](Controls.md).
 
 Features not normally available in the arcade game, added by the Windows port.
 
-These are in the port's menu, under **GAME**: press Esc to open it. A change is used from **Reset game** or the next start.
+These are in the port's menu, under **Game options**: press Esc to open it. A change is used from **Reset game** or the next start.
 Each row's first choice leaves the game as it was.
 
 | Extra | What it does |
@@ -102,3 +103,4 @@ These are for the Type X2 build of the game, not the NESiCAxLive one.
 
 ## Known issues
 
+- Windows: save states do not work while a movie plays.

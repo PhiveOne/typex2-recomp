@@ -1,13 +1,14 @@
 # The King of Fighters 2002 Unlimited Match
 
-![The King of Fighters 2002 Unlimited Match, running in typex2-recomp](images/kof2002um.jpg)
+![The King of Fighters 2002 Unlimited Match, running in typex2-recomp](images/kof2002um-title.jpg)
 
 | | |
 |---|---|
 | Board | Type X2, NESiCAxLive (SNK Playmore, 2011; this build: version 1.20, 2011/11/24) |
 | `games/` id | `kof2002um` |
-| Status | **Playable** on macOS and in the Android app: attract mode with sound, coin / start, How to Play, team and order select, fights, the test menu. Fights run at 60 fps in the app and in the RetroArch core (a scripted fight there; about 1.3-1.9 ms of game work a frame on the test tablet). |
+| Status | **Playable** on macOS and in the Android app: attract mode with sound, coin / start, How to Play, team and order select, fights, the test menu. Fights run at 60 fps in the app and in the RetroArch core (a scripted fight there; about 1.3-1.9 ms of game work a frame on the test tablet). **Playable** on Windows. |
 | Executable | `game.exe` (TeknoParrot-format dumps work: the extra DLLs in the folder are ignored) |
+| Tested SHA-256 | `c13d0bc6cca568d5880ee9c6e9e14f5324c21e52e8798e84bcf1e9928a2ea28d` (`game.exe`, Windows port) |
 | Resolutions | 640×480 |
 
 ## Controls
@@ -73,7 +74,7 @@ test switch (F2, or hold Select). [Controls](Controls.md).
 
 Features not normally available in the arcade game, added by the Windows port.
 
-These are in the port's menu, under **GAME**: press Esc to open it. A change is used from **Reset game** or the next start.
+These are in the port's menu, under **Game options**: press Esc to open it. A change is used from **Reset game** or the next start.
 Each row's first choice leaves the game as it was.
 
 | Extra | What it does |

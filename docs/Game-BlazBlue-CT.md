@@ -1,6 +1,6 @@
 # BlazBlue: Calamity Trigger
 
-![BlazBlue: Calamity Trigger, running in typex2-recomp](images/bbct.jpg)
+![BlazBlue: Calamity Trigger, running in typex2-recomp](images/bbct-title.jpg)
 
 | | |
 |---|---|
@@ -8,6 +8,7 @@
 | `games/` id | `bbct` |
 | Status | **Playable** on macOS, and on Windows (a player's report with 0.6.5: Windows 10, NVIDIA RTX 4060 Ti, [#6](https://github.com/PabloVSouza/typex2-recomp/issues/6)). **Playable, issues** in RetroArch on Android: 60 fps in attract mode and fights, 0.3-0.7 s pauses at character select and fight start. The Android app isn't tested. |
 | Executable | `game.exe`: the arcade `launcher.exe` with the save paths changed (`d:\` → `sv\`); the code is identical |
+| Tested SHA-256 | `c2e20d88fa4c14088316348e0ed230e1a21acd8a90bf062fd52f874af7f26a1e` (`launcher.exe`, Windows port) |
 | Resolutions | 1280×768 (HD); 640×480 (SD, a 4:3 picture) |
 
 ## Controls
@@ -65,3 +66,4 @@ Features not normally available in the arcade game, added by the Windows port.
   added 0.25 s, on top of a longer loading frame): texture memory is allocated
   while the game loads, queued uploads no longer copy their data, and the
   command buffer grows without copies.
+- Windows: save states do not work while a movie plays.

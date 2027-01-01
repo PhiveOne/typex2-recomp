@@ -1,6 +1,6 @@
 # Half-Life 2 Survivor
 
-![Half-Life 2 Survivor, running in taitox2-recomp](images/hl2survivor.jpg)
+![Half-Life 2 Survivor, running in taitox2-recomp](images/hl2survivor-title.jpg)
 
 | | |
 |---|---|
@@ -73,7 +73,7 @@ Features not normally available in the arcade game, added by the Windows port.
 **Mouse aiming**, its **sensitivity** and the **separate driving controls** are
 described under [Controls](#controls).
 
-The rest is in the port's menu, under **GAME**: press Esc to open it. A change is used from **Reset game** or the next start.
+The rest is in the port's menu, under **Game options**: press Esc to open it. A change is used from **Reset game** or the next start.
 Each row's first choice leaves the game as it was.
 
 | Extra | What it does |
@@ -109,6 +109,6 @@ nothing to unlock there.
   card.
 - No save states during the movies.
 - The Test key does nothing: the cabinet's test menu is a program of its own.
-  Its settings are under **GAME** instead.
+  Its settings are under **Game options** instead.
 - Not checked yet: a story chapter played to its end, the later chapters, and
   driving the buggy.
