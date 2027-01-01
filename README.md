@@ -121,6 +121,7 @@ Recompiled games running on a Mac (Metal); the same games run on Android and in 
 | GigaWing Generations | — | — | ✅ | [page](docs/Game-GigaWing-Generations.md) |
 | Half-Life 2 Survivor | — | — | ✅ | [page](docs/Game-Half-Life-2-Survivor.md) |
 | Homura | — | — | ✅ | [page](docs/Game-Homura.md) |
+| Ikaruga | — | — | ✅ | [page](docs/Game-Ikaruga.md) |
 | KOF Sky Stage | — | — | ✅ | [page](docs/Game-KOF-Sky-Stage.md) |
 | Otomedius | — | — | ✅ | [page](docs/Game-Otomedius.md) |
 | Raiden III | — | — | ✅ | [page](docs/Game-Raiden-III.md) |
